@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/topBar"
+    android:layout_width="match_parent"
+    android:layout_height="64dp"
+    android:background="@android:color/white"
+    android:paddingHorizontal="12dp"
+    android:elevation="6dp">
+
+    <ImageButton
+        android:id="@+id/btnTopBack"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_centerVertical="true"
+        android:background="#F2F2F2"
+        android:src="@android:drawable/ic_media_previous"
+        android:contentDescription="Back"
+        android:padding="8dp" />
+
+    <TextView
+        android:id="@+id/txtTopTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:text="AESTHETE"
+        android:textStyle="bold"
+        android:textSize="18sp"
+        android:textColor="#111111" />
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentEnd="true"
+        android:layout_centerVertical="true"
+        android:orientation="horizontal">
+
+        <ImageButton
+            android:id="@+id/btnTopMenu"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:background="#F2F2F2"
+            android:src="@android:drawable/ic_menu_sort_by_size"
+            android:contentDescription="Menu"
+            android:padding="8dp" />
+
+        <ImageButton
+            android:id="@+id/btnTopBag"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_marginStart="8dp"
+            android:background="#F2F2F2"
+            android:src="@android:drawable/ic_menu_share"
+            android:contentDescription="Bag"
+            android:padding="8dp" />
+    </LinearLayout>
+
+</RelativeLayout>

@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.example.aesthete.ui.home.HomeFragment"
+        android:label="Home">
+        <action
+            android:id="@+id/action_homeFragment_to_shopFragment"
+            app:destination="@id/shopFragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_cartFragment"
+            app:destination="@id/cartFragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_productDetailsFragment"
+            app:destination="@id/productDetailsFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/shopFragment"
+        android:name="com.example.aesthete.ui.shop.ShopFragment"
+        android:label="Shop">
+        <action
+            android:id="@+id/action_shopFragment_to_productDetailsFragment"
+            app:destination="@id/productDetailsFragment" />
+        <action
+            android:id="@+id/action_shopFragment_to_cartFragment"
+            app:destination="@id/cartFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/productDetailsFragment"
+        android:name="com.example.aesthete.ui.details.ProductDetailsFragment"
+        android:label="Product Details">
+
+        <argument
+            android:name="productId"
+            app:argType="integer"
+            android:defaultValue="-1" />
+
+        <action
+            android:id="@+id/action_productDetailsFragment_to_cartFragment"
+            app:destination="@id/cartFragment" />
+    </fragment>
+
+
+    <fragment
+        android:id="@+id/cartFragment"
+        android:name="com.example.aesthete.ui.cart.CartFragment"
+        android:label="Cart" />
+
+    <!-- placeholders (bottom nav needs them) -->
+    <fragment
+        android:id="@+id/wishlistFragment"
+        android:name="com.example.aesthete.ui.wishlist.WishlistFragment"
+        android:label="Wishlist" />
+
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="com.example.aesthete.ui.profile.ProfileFragment"
+        android:label="Profile" />
+
+    <fragment
+        android:id="@+id/orderConfirmedFragment"
+        android:name="com.example.aesthete.ui.checkout.OrderConfirmedFragment"
+        android:label="Order Confirmed" />
+
+
+</navigation>
